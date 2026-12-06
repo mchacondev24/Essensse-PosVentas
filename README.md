@@ -32,12 +32,7 @@
    - **Cámara Web / Dispositivo Móvil:** Escáner integrado para lectura óptica sin periféricos externos.
    - **Básculas y Balanzas Digitales de Mostrador:** Protocolo serie RS-232 / USB HID con lectura continua, botón de tara, reseteo a cero y cálculo automático de precio por peso (kg / lb). Compatible con Torrey, CAS, Toledo y Cardinal.
 
-4. **Facturación Electrónica Fiscal DGI (Dirección General de Ingresos):**  
-   - Generación de código **CUFE** (Código Único de Factura Electrónica) con firma digital SHA-256.
-   - Generación de comprobante fiscal en formato **XML UBL 2.1** con especificación de firma digital XMLDSig.
-   - Código QR fiscal con enlace de consulta DGI directo.
-
-5. **10 Reportes Estratégicos y Fiscales (Exportables a PDF y Excel):**  
+4. **10 Reportes Estratégicos y Fiscales (Exportables a PDF y Excel):**  
    1. **Ventas Diarias y por Método de Pago:** Efectivo, Tarjeta, Transferencia y Crédito.
    2. **Top Productos Más Vendidos y Rotación:** Artículos de mayor demanda y unidades vendidas.
    3. **Valoración Total de Inventario y Stock Bajo:** Valuación monetaria al costo de compra y alertas de reposición.
@@ -46,22 +41,22 @@
    6. **Antigüedad de Cuentas por Cobrar (Clientes):** Saldos pendientes, abonos parciales y límites de crédito.
    7. **Cuentas por Pagar a Proveedores:** Facturas de compras a crédito y compromisos financieros.
    8. **Histórico de Arqueos y Cierres de Caja Chica:** Cuadres Z/X, sobrantes y faltantes de dinero.
-   9. **Liquidación de IVA Fiscal y Facturas DGI:** Base gravada, débito fiscal y reporte mensual impositivo.
+   9. **Liquidación de IVA Fiscal:** Base gravada, débito fiscal y reporte mensual impositivo.
    10. **Auditoría de Movimientos por Usuario y Cajero:** Trazabilidad completa de operaciones.
 
-6. **Control de Caja Chica & Arqueo de Turno (Cortes X y Z):**  
+5. **Control de Caja Chica & Arqueo de Turno (Cortes X y Z):**  
    - Apertura de turno con fondo inicial en efectivo.
    - Registro de gastos menores y retiros de bóveda.
    - Arqueo ciego con conteo físico vs dinero esperado en sistema.
 
-7. **Multiusuario & Roles Granulares (RBAC):**  
+6. **Multiusuario & Roles Granulares (RBAC):**  
    - Roles: `SuperAdmin`, `Admin`, `Cajero`, `Bodeguero` y `Contador`.
    - Permisos independientes por módulo (Lectura, Creación, Actualización, Eliminación y Exportación).
 
-8. **Sincronización en la Nube & Backup en Google Drive:**  
+7. **Sincronización en la Nube & Backup en Google Drive:**  
    - Descarga de copias de seguridad encriptadas en `.json` y sincronización en segundo plano.
 
-9. **API Swagger / OpenAPI 3.0 en Red Local:**  
+8. **API Swagger / OpenAPI 3.0 en Red Local:**  
    - Consola interactiva de pruebas y especificación lista para integrar aplicaciones móviles Flutter, ecommerce o sistemas ERP externos.
 
 ---
